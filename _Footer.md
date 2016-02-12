@@ -1,1 +1,1 @@
-[Diamond Inc](https://diamond.io)
+[Diamond Inc.](https://diamond.io) 2016
